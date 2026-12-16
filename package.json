@@ -1,0 +1,45 @@
+{
+  "name": "claude-platform-agent",
+  "version": "3.0.6",
+  "description": "Claude agents on your computer, in a terminal or in the background, paid with the Claude Platform API credits of your Claude plan instead of its usage limits.",
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "typecheck": "tsc -p tsconfig.test.json",
+    "test": "node scripts/test.mjs",
+    "test:unit": "node scripts/test.mjs unit/",
+    "test:e2e": "node scripts/test.mjs e2e/"
+  },
+  "keywords": [
+    "claude",
+    "anthropic",
+    "agent",
+    "claude-agent-sdk",
+    "cli"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "0.3.348",
+    "cross-spawn": "7.1.2"
+  },
+  "devDependencies": {
+    "@types/cross-spawn": "6.0.6",
+    "@types/node": "26.6.12",
+    "tsx": "4.23.16",
+    "typescript": "7.0.2"
+  },
+  "bin": {
+    "pclaude": "dist/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/achillebourgault/claude-platform-agent.git"
+  }
+}
